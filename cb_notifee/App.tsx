@@ -11,6 +11,7 @@ import {
 import {GestureHandlerRootView} from 'react-native-gesture-handler';
 import {View} from 'react-native';
 import useFCMSetup from './src/useFCMSetup';
+import FlatDetector from './src/components/FlatDetector';
 
 const Stack = createNativeStackNavigator();
 
@@ -24,6 +25,7 @@ export default function App() {
   }, []);
   return (
     <GestureHandlerRootView style={{flex: 1}}>
+    <FlatDetector/>
       <SafeAreaProvider>
         <RootContainer />
       </SafeAreaProvider>

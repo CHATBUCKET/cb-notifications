@@ -1,9 +1,11 @@
 {
   "buildFiles": [
+    "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\@react-native-async-storage\\async-storage\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-gesture-handler\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-reanimated\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-screens\\android\\src\\main\\jni\\CMakeLists.txt",
+    "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-vector-icons\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native-worklets\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "D:\\Chat-Bucket\\cb-notifications\\cb_notifee\\node_modules\\react-native\\ReactAndroid\\cmake-utils\\default-app-setup\\CMakeLists.txt"
   ],
@@ -22,6 +24,11 @@
     "{LIST_OF_TARGETS_TO_BUILD}"
   ],
   "libraries": {
+    "react_codegen_RNVectorIconsSpec::@479809fae146501fd34d": {
+      "artifactName": "react_codegen_RNVectorIconsSpec",
+      "abi": "x86",
+      "runtimeFiles": []
+    },
     "react_codegen_rnreanimated::@8afabad14bfffa3f8b9a": {
       "artifactName": "react_codegen_rnreanimated",
       "abi": "x86",
@@ -66,6 +73,11 @@
     },
     "react_codegen_rnworklets::@68f58d84d4754f193387": {
       "artifactName": "react_codegen_rnworklets",
+      "abi": "x86",
+      "runtimeFiles": []
+    },
+    "react_codegen_rnasyncstorage::@1596841e19ec5b9eeffe": {
+      "artifactName": "react_codegen_rnasyncstorage",
       "abi": "x86",
       "runtimeFiles": []
     }
